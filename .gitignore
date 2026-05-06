@@ -1,0 +1,19 @@
+# Build and IDE files
+build/
+.vscode/
+.clangd
+.DS_Store
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+compile_commands.json
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+ninja_log
+ninja_deps
